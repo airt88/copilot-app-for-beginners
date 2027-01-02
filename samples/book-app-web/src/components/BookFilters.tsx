@@ -27,7 +27,7 @@ export function BookFilters({
         <input
           type="search"
           value={searchTerm}
-          placeholder="Search by title or author"
+          placeholder="Zoek op titel of auteur"
           onChange={(event) => onSearchTermChange(event.target.value)}
         />
       </label>
