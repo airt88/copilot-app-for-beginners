@@ -49,8 +49,9 @@ export default function App() {
         <p className="eyebrow">GitHub Copilot app sample</p>
         <h1>Book Collection</h1>
         <p>
-          Explore a small reading list used throughout the course to practice issues, pull
-          requests, review comments, tests, and browser validation.
+          Dit is een kleine boekenlijst om mee te oefenen. In deze cursus leer je werken met
+          issues, pull requests, reacties op code en tests. Je kunt de app ook in je browser
+          uitproberen.
         </p>
       </section>
 
@@ -71,7 +72,7 @@ export default function App() {
       <section className="book-results" aria-live="polite">
         <div className="results-heading">
           <h2>{filteredBooks.length} books shown</h2>
-          <p>Stats update as filters change so learners can validate behavior quickly.</p>
+          <p>Kies andere filters om de cijfers te zien veranderen.</p>
         </div>
 
         {filteredBooks.length > 0 ? (
@@ -83,7 +84,7 @@ export default function App() {
         ) : (
           <div className="empty-state" role="status">
             <h2>No matching books found</h2>
-            <p>Try a different search term, genre, or reading status.</p>
+            <p>Zoek op een ander woord, kies een ander soort boek of verander of het al gelezen is.</p>
           </div>
         )}
       </section>
